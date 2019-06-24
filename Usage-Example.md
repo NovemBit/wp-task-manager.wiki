@@ -1,6 +1,6 @@
 ```
 if( class_exists( 'BTM_Plugin', false ) ){
-	$task1 = $asd = new BTM_Task(
+	$task1 = new BTM_Task(
 		'do_something1',
 		array( 'arg_1' => 'Arg 1', 'arg_2' => 'Arg 2', 'arg_3' => 'Arg 3' ),
 		10,
