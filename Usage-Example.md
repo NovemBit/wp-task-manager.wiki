@@ -43,6 +43,6 @@ if( class_exists( 'BTM_Plugin', false ) ){
 		return $task_run_filter_log;
 	}
 	
-	add_filter( 'btm_do_something1', 'do_something1', 10, 3 );
+	add_filter( BTM_Plugin_Options::get_instance()->get_task_filter_name_prefix() . 'do_something1', 'do_something1', 10, 3 );
 }
 ```
